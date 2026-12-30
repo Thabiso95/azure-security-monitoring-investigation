@@ -1,0 +1,44 @@
+[
+  {
+    "event_id": "ACTIVITY-001",
+    "timestamp": "2026-12-28T09:07:00Z",
+    "initiated_by": "m.jones",
+    "source_ip": "198.51.100.24",
+    "operation": "Microsoft.Authorization/roleAssignments/write",
+    "target": "Subscription",
+    "result": "Success",
+    "details": "Role assignment created: User Access Administrator",
+    "properties": {
+      "principalId": "U010",
+      "principalType": "User",
+      "roleName": "User Access Administrator",
+      "scope": "Subscription"
+    }
+  },
+  {
+    "event_id": "ACTIVITY-002",
+    "timestamp": "2026-12-28T09:09:00Z",
+    "initiated_by": "m.jones",
+    "source_ip": "198.51.100.24",
+    "operation": "Microsoft.Authorization/roleAssignments/write",
+    "target": "Resource Group: Production-RG",
+    "result": "Success",
+    "details": "Role assignment created: Contributor",
+    "properties": {
+      "principalId": "SP001",
+      "principalType": "ServicePrincipal",
+      "roleName": "Contributor",
+      "scope": "Production-RG"
+    }
+  },
+  {
+    "event_id": "ACTIVITY-003",
+    "timestamp": "2026-12-28T09:12:00Z",
+    "initiated_by": "p.dube",
+    "source_ip": "192.0.2.50",
+    "operation": "Microsoft.Storage/storageAccounts/listKeys/action",
+    "target": "Storage Account: financebackup01",
+    "result": "Failure",
+    "details": "Authorization failed"
+  }
+]

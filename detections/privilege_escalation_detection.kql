@@ -1,0 +1,13 @@
+AzureActivity
+| where TimeGenerated between (datetime(2026-12-28 09:00:00) .. datetime(2026-12-28 09:15:00))
+| where OperationNameValue =~ "Microsoft.Authorization/roleAssignments/write"
+| where ActivityStatusValue =~ "Success"
+| project
+    TimeGenerated,
+    Caller,
+    CallerIpAddress,
+    OperationNameValue,
+    ResourceGroup,
+    ActivityStatusValue,
+    Properties
+| order by TimeGenerated asc

@@ -1,0 +1,46 @@
+[
+  {
+    "principal_id": "U010",
+    "display_name": "Temporary Operations Account",
+    "principal_type": "User",
+    "account_enabled": true,
+    "owner": "Unknown",
+    "department": "Unknown",
+    "existing_roles": [],
+    "approved_role_assignments": [],
+    "identity_status": "Unverified"
+  },
+  {
+    "principal_id": "SP001",
+    "display_name": "Automation Service Principal",
+    "principal_type": "ServicePrincipal",
+    "account_enabled": true,
+    "owner": "Unknown",
+    "department": "Unknown",
+    "existing_roles": [],
+    "approved_role_assignments": [],
+    "identity_status": "Unverified"
+  },
+  {
+    "principal_id": "U001",
+    "display_name": "j.smith",
+    "principal_type": "User",
+    "account_enabled": true,
+    "owner": "IT Department",
+    "department": "IT",
+    "existing_roles": [],
+    "approved_role_assignments": [],
+    "identity_status": "Verified"
+  },
+  {
+    "principal_id": "U002",
+    "display_name": "p.dube",
+    "principal_type": "User",
+    "account_enabled": true,
+    "owner": "Finance Department",
+    "department": "Finance",
+    "existing_roles": [],
+    "approved_role_assignments": [],
+    "identity_status": "Verified"
+  }
+]

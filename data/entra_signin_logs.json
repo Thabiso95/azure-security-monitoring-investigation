@@ -1,0 +1,79 @@
+[
+  {
+    "event_id": "SIGNIN-001",
+    "timestamp": "2026-12-28T08:30:00Z",
+    "user": "j.smith",
+    "source_ip": "192.0.2.50",
+    "location": "Johannesburg, ZA",
+    "application": "Microsoft 365",
+    "result": "Success",
+    "error_code": "0",
+    "device": "Windows 11"
+  },
+  {
+    "event_id": "SIGNIN-002",
+    "timestamp": "2026-12-28T09:00:00Z",
+    "user": "m.jones",
+    "source_ip": "198.51.100.24",
+    "location": "Unknown",
+    "application": "Microsoft 365",
+    "result": "Failure",
+    "error_code": "50126",
+    "device": "Unknown"
+  },
+  {
+    "event_id": "SIGNIN-003",
+    "timestamp": "2026-12-28T09:01:00Z",
+    "user": "p.dube",
+    "source_ip": "198.51.100.24",
+    "location": "Unknown",
+    "application": "Microsoft 365",
+    "result": "Failure",
+    "error_code": "50126",
+    "device": "Unknown"
+  },
+  {
+    "event_id": "SIGNIN-004",
+    "timestamp": "2026-12-28T09:02:00Z",
+    "user": "s.brown",
+    "source_ip": "198.51.100.24",
+    "location": "Unknown",
+    "application": "Microsoft 365",
+    "result": "Failure",
+    "error_code": "50126",
+    "device": "Unknown"
+  },
+  {
+    "event_id": "SIGNIN-005",
+    "timestamp": "2026-12-28T09:03:00Z",
+    "user": "d.miller",
+    "source_ip": "198.51.100.24",
+    "location": "Unknown",
+    "application": "Microsoft 365",
+    "result": "Failure",
+    "error_code": "50126",
+    "device": "Unknown"
+  },
+  {
+    "event_id": "SIGNIN-006",
+    "timestamp": "2026-12-28T09:04:00Z",
+    "user": "l.adams",
+    "source_ip": "198.51.100.24",
+    "location": "Unknown",
+    "application": "Microsoft 365",
+    "result": "Failure",
+    "error_code": "50126",
+    "device": "Unknown"
+  },
+  {
+    "event_id": "SIGNIN-007",
+    "timestamp": "2026-12-28T09:05:00Z",
+    "user": "m.jones",
+    "source_ip": "198.51.100.24",
+    "location": "Unknown",
+    "application": "Microsoft 365",
+    "result": "Success",
+    "error_code": "0",
+    "device": "Unknown"
+  }
+]
